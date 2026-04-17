@@ -1,0 +1,2 @@
+# coolmacro
+Macro forecasting tool
